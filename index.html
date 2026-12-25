@@ -1,0 +1,505 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人工木デッキ｜床板と幕板の費用を比べる</title>
+<meta name="description" content="人工木デッキ6候補の板材費とサンプル代を比較。デッキ幅と階段の有無から床板と幕板の購入本数を計算できます。">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#123c38">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;font:15px/1.65 "Yu Gothic UI",Meiryo,sans-serif;color:#243f3e;--teal:#08675b;--line:#d3ded9;--nut:#94431c;--mut:#506664;scroll-padding-top:90px}main,nav{max-width:1230px;width:94%;margin:auto}main{padding:24px 0 48px}
+header{background:#123c38;color:white;position:sticky;top:0;z-index:2}header button,header a{color:#fff;border:1px solid #a3c6c0;background:none;padding:6px 12px;border-radius:6px;cursor:pointer;font:inherit;font-size:14px;text-decoration:none}
+nav,.pick,.top,.line,.group{display:flex;justify-content:space-between;gap:12px;align-items:center}nav{padding:11px 0}nav .group{gap:9px}nav b{font-size:21px}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{line-height:1.33}h1{font-size:clamp(25px,3.1vw,37px);letter-spacing:.015em;margin:6px 0 12px}h2{font-size:24px}h3{font-size:21px;margin:9px 0 7px}a{color:var(--teal);text-decoration-color:#81b4a6;text-underline-offset:3px;font-weight:600}a:hover{color:var(--nut)}small{font-size:.85em}a:focus-visible,button:focus-visible{outline:3px solid #e58c44}
+.intro{display:grid;grid-template-columns:2fr auto;gap:26px;align-items:center}.intro img{display:block;width:230px;height:auto;border-radius:9px}.tag,.top{font-size:13px;font-weight:650;color:var(--teal)}.memo{font-size:14px;margin-top:13px;color:var(--nut)}
+section{margin-top:24px}.line{border-top:2px solid #214b43;padding:15px 0 8px}.line a{white-space:nowrap}.group{display:flex;flex-wrap:wrap;gap:15px;justify-content:flex-start}
+.resta,.others{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:13px}
+.item,.other{border-radius:12px;border:1px solid var(--line);background:#fff;padding:19px 20px;display:flex;flex-direction:column;min-width:0}.top b{color:#805532;background:#f7f0e5;padding:3px 10px;border-radius:40px;font-size:13px}
+.palette{list-style:none;margin:10px 0 13px;padding-left:0}.palette li{padding:3px 0;font-size:15px}.palette em{display:inline-block;text-align:center;min-width:30px;font-style:normal;background:#e5ede9;color:#0b5d57;border-radius:4px;margin-right:10px;font-size:13px;font-weight:bold;font-variant-numeric:tabular-nums}
+.spec,.artbox{background:#f2f5f2;border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.8}.spec{margin-top:auto}.artbox{margin:14px 0 5px}.artbox ul{margin:4px 0 6px;padding-left:23px}
+.pick{margin-top:13px;min-height:37px}.pick label{font-size:15px;display:flex;align-items:center;gap:7px;font-weight:600;cursor:pointer}.pick a{font-size:14px;color:white;background:var(--teal);padding:7px 14px;display:block;white-space:nowrap;text-decoration:none;border-radius:6px;line-height:1.6}.pick a:hover{background:#004538}
+input{margin:0;accent-color:var(--teal);width:18px;height:18px;cursor:pointer;flex-shrink:0}
+.links{margin:9px 0 0}.links .pick{margin:0;padding:6px 0;border-bottom:1px solid #e0e9e5}.links .pick a{padding:2px 0;color:var(--teal);background:none;font-size:13px;text-decoration:underline}.links label{font-size:14px}.sub,.hint{font-size:13px;color:var(--mut);margin-top:11px}.hint{font-size:14px}.hint a{display:inline-block}footer{margin-top:22px;background:#e6eeea;padding:16px 20px;border-radius:10px}footer h2{font-size:18px;margin-bottom:6px}.footer{color:var(--mut);font-size:13px;margin-top:10px}
+#note{font-size:13px;color:#edf9ec}#total{white-space:nowrap}header a:hover,header button:hover{background:#eff6f3;color:#0e433b}
+@media(max-width:1030px){.others,.resta{gap:9px}.item,.other{padding:15px}.pick a{padding:6px 9px}.links .pick{flex-wrap:wrap;gap:5px}.intro img{width:200px}}
+@media(max-width:850px){.resta,.others{grid-template-columns:1fr}.line{align-items:flex-start;flex-direction:column;gap:8px}.intro{gap:12px}.intro img{width:158px}.palette{display:flex;gap:6px 18px;flex-wrap:wrap}.intro p{font-size:14px}.group{gap:7px 15px}nav{flex-wrap:wrap}nav .group{gap:6px}.top{font-size:14px}.line h2{font-size:21px}.item,.other{padding:18px}.resta p{font-size:14px}}
+@media(max-width:610px){.intro{display:block}.intro img{display:none}main{padding-top:17px}nav{gap:3px;padding:6px 0;display:block}.group{gap:6px 9px}nav .group{justify-content:space-between}#note{font-size:12px}nav b{font-size:18px}header button{font-size:12px;padding:5px 7px}.line a{font-size:13px}.links label{font-size:14px}.pick a{font-size:14px}.link{word-break:break-all}.tag{font-size:12px}.palette li{font-size:14px}.pick{margin-top:10px}}
+@media print{header{position:static;background:white;color:#163a32}header button,#note,.intro img{display:none}main,nav{width:100%}main{padding-top:6px}.intro{display:block}section{break-inside:avoid}.resta,.others{grid-template-columns:repeat(3,minmax(0,1fr))}.pick a{background:white;color:#0a6259;padding:0}body{font-size:12px}.palette{display:block}.links .pick{margin-top:1px;padding:2px 0}.pick{flex-wrap:wrap}#more{break-before:page}}
+/* 板材の購入費とサンプルの見積もりは個別に集計 */
+:root{scroll-padding-top:84px}
+main{padding-top:18px}
+.intro img{width:178px}.memo{margin-top:7px}h1{margin:4px 0 8px}
+#woodCost{margin-top:19px;padding-top:15px;border-top:2px solid #214b43;font-variant-numeric:tabular-nums}
+.priceTitle,.dims,.widthBox,.sizes,.withsteps,.doubleline,.prhead,.balance,.priceName{display:flex;align-items:center}
+.priceTitle,.balance,.prhead{justify-content:space-between;gap:8px}
+.priceTitle{margin-bottom:13px;align-items:end}
+.priceTitle>div:first-child{display:flex;align-items:baseline;gap:11px;flex-direction:row-reverse}
+.eyebrow,.scope{color:var(--mut);font-size:13px}.eyebrow{font-weight:600}
+.dims{flex-wrap:wrap;gap:10px 22px}
+.widthBox,.sizes,.withsteps,.doubleline{gap:7px}
+.widthBox,.withsteps,.doubleline{font-size:14px;font-weight:600}.widthBox span{font-weight:400}
+.widthBox i{font-style:normal;padding:0 3px;color:#738983}
+#woodWidth{width:103px;height:39px;padding:5px 6px;text-align:center;line-height:1.2;font-family:inherit;font-weight:700;font-size:17px;color:#143e36;border:1px solid #6e9085;border-radius:6px;cursor:text;background:#fff}
+#woodWidth[aria-invalid=true]{border-color:#b14218}
+#woodWidth:focus-visible,summary:focus-visible{outline:3px solid #e58c44;outline-offset:2px}
+.sizes button,.prbutton{border:1px solid #b9cdc6;border-radius:6px;background:#fff;color:var(--teal);cursor:pointer;font:inherit;font-weight:600;font-size:13px;line-height:1.5;padding:7px 12px}
+.sizes button:hover,.prbutton:hover{background:#e7f1ec;border-color:var(--teal)}
+.sizes button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+.withsteps,.doubleline{cursor:pointer;color:#164c43}
+#howWide,#invalidWidth,.tinyhelp{font-size:13px;line-height:1.6;color:var(--mut);margin:8px 0 0}
+#invalidWidth{color:#8c3713;font-weight:700}
+.buygrid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(355px,1fr);gap:18px;align-items:start;margin:14px 0 10px}
+.choicetable,#boardRows,.priceName,.chosen{min-width:0}
+.rowsHead,.priceRow{display:grid;grid-template-columns:minmax(0,1fr) 10% 10% 19% 18%;align-items:center;width:100%;padding:0 16px;text-align:right}
+.rowsHead{color:var(--mut);font-size:13px;font-weight:600;margin-bottom:5px}
+.rowsHead span:first-child{text-align:left}
+#boardRows{border:1px solid #c9d8d2;overflow:hidden;border-radius:10px;background:#fff}
+.priceRow{appearance:none;color:inherit;font:inherit;line-height:1.4;cursor:pointer;background:none;border:0;padding-top:7px;padding-bottom:7px;min-height:55px}
+.priceRow+.priceRow{border-top:1px solid #e1e9e5}
+.priceRow[aria-pressed=true]{background:#e2f0e9;box-shadow:inset 4px 0 var(--teal);color:#104c41}
+.priceRow:hover{background:#eff6f3}.priceRow:focus-visible{outline-offset:-3px}
+.priceName{text-align:left;gap:10px}
+.priceName b{display:block;font-size:15px}.allmoney,.compared,.nf,.nm,.detailLine b{white-space:nowrap}
+.priceName small{display:block;color:var(--mut);font-size:12px;margin-top:1px}
+.ring{flex:0 0 15px;height:15px;background:white;border:1px solid #9db5ad;border-radius:50%}
+.priceRow[aria-pressed=true] .ring{background:var(--teal);border-color:var(--teal);box-shadow:inset 0 0 0 3px white}
+.allmoney{font-size:17px;font-weight:700;letter-spacing:.005em}
+.compared,.nm,.nf{font-size:14px}.compared{color:var(--mut)}.saving{color:#00675c}.premium{color:#934723}
+.chosen{background:#fff;border-radius:11px;border:1px solid #b6d1c6;padding:17px 21px;box-shadow:0 2px 5px #1c3c3510}
+.balance{line-height:1.4}.balance b{font-size:17px;color:#14483f}.balance a{font-size:13px;white-space:nowrap}
+#selSize,#compareLabel,#itemNote{font-size:13px;color:var(--mut);line-height:1.55}
+#selSize{margin-top:7px}#selCost{color:#085e52;font-size:clamp(31px,3.1vw,39px);font-weight:700;letter-spacing:-.02em;line-height:1.25;margin:2px 0}
+#compareLabel{color:#235f54;font-weight:600}
+#math{margin-top:13px}
+.detailLine{padding:10px 0 8px;border-top:1px solid var(--line);line-height:1.55}
+.detailLine>div{display:grid;grid-template-columns:1fr 1.6fr 1.12fr;align-items:center;gap:6px}
+.detailLine span{font-size:14px}.detailLine b{text-align:right;font-size:16px}
+.detailLine small{font-size:12px;color:var(--mut)}.detailLine a small{color:inherit;font-size:.8em}
+.stepinside{text-align:right;font-size:13px;color:#315c50;font-weight:600;border-top:1px solid var(--line);padding:6px 0 3px}
+.shortJump{display:none}
+#jumpArt{background:none;color:var(--teal);text-decoration:underline;text-underline-offset:3px;padding:6px 0 0;font:inherit;font-weight:bold;font-size:13px;cursor:pointer;border:none}
+#jumpArt:hover{color:var(--nut)}
+#doubleArt:focus{outline:3px solid #e58c44;outline-offset:2px}
+#itemNote{background:#f1f5f0;border-radius:6px;padding:9px 11px;margin-top:5px}
+.logic{font-size:14px;border-top:1px solid var(--line);margin-top:15px}
+.logic summary{cursor:pointer;padding:11px 0 3px;color:var(--teal);font-weight:650}
+.logicBody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 30px;margin:10px 0 12px}
+.logicBody b{color:#1a594c}
+.miniprice{padding:10px 13px;margin:5px 0 13px;border-radius:8px;background:#f4f6f4;font-variant-numeric:tabular-nums}
+.selectedBoard .miniprice{background:#e3f1ea}.selectedBoard{border-color:#8bb3a7}
+.prhead{color:#185348;font-size:14px;font-weight:600}.prhead strong{font-size:21px;color:#085e52;line-height:1.4}
+.prstat,.prdetail{font-size:13px;line-height:1.65}.prstat{color:var(--mut);margin-top:2px}.prbutton{margin-top:7px;padding:5px 10px}
+@media(max-width:1120px){
+ .buygrid{gap:13px}.rowsHead,.priceRow{padding-left:11px;padding-right:11px}
+ .priceName{gap:7px}.priceName b{font-size:14px}.compared,.nf,.nm{font-size:13px}.allmoney{font-size:16px}
+ .chosen{padding:16px}.dims{gap:10px 16px}.sizes button{padding:7px 9px}
+}
+@media(max-width:970px){
+ .shortJump{display:inline-block}
+ .buygrid{grid-template-columns:minmax(0,1fr)}.chosen{display:grid;grid-template-columns:40% minmax(0,1fr);align-content:start;grid-template-rows:auto auto auto 1fr auto;column-gap:20px}
+ .balance,#selSize,#selCost,#compareLabel{grid-column:1}.balance{grid-row:1}
+ #math{margin:0;grid-column:2;grid-row:1/5}#itemNote{grid-column:1/-1;grid-row:5}
+ .detailLine:first-child{border-top:0;padding-top:0}
+ .eyebrow{display:none}:root{scroll-padding-top:108px}
+}
+@media(max-width:720px){
+ .priceTitle{display:block;margin-bottom:10px}#costHeading{font-size:21px}
+ .priceTitle>div:first-child{display:block}.scope{margin-top:4px}
+ .intro img{width:138px}
+ .logicBody{grid-template-columns:1fr}
+ .chosen{display:block}.detailLine:first-child{padding-top:9px;border-top:1px solid var(--line)}
+ #math{margin-top:9px}.detailLine{padding:7px 0}
+ .rowsHead,.priceRow{grid-template-columns:minmax(0,1fr) 9% 9% 21% 21%}
+ .priceName b{font-size:13px}.allmoney{font-size:14px}.compared,.nf,.nm,.rowsHead{font-size:12px}
+ .priceName small{font-size:11px}.ring{flex-basis:12px;height:12px}
+ .priceRow[aria-pressed=true] .ring{box-shadow:inset 0 0 0 2px #fff}
+}
+@media(max-width:535px){
+ .ring{display:none}.priceName{gap:0}.rowsHead,.priceRow{padding-left:9px;padding-right:7px;grid-template-columns:minmax(0,1fr) 9% 9% 23% 22%}
+ .compared,.nm,.nf,.rowsHead{font-size:11.5px}.allmoney{font-size:13.5px}.priceName b{font-size:12.5px}
+ #woodCost{margin-top:15px;padding-top:11px}.widthBox{font-size:13px;gap:5px}
+ .sizes{gap:5px}.sizes button{font-size:12px;padding:8px 10px}
+ .scope,.tinyhelp,#howWide{font-size:12px}.dims{gap:9px}
+ .chosen{padding:13px}.detailLine>div{gap:4px;grid-template-columns:.83fr 1.55fr 1.15fr}
+ .detailLine span{font-size:13px}.detailLine b{font-size:15px}.balance b{font-size:16px}
+ .logic{font-size:13px}.miniprice{padding:9px}.withsteps{padding:4px 0}
+}
+@media(max-width:389px){
+ .rowsHead,.priceRow{grid-template-columns:minmax(0,1fr) 25% 25%}
+ .nf,.nm,.rowsHead span:nth-child(2),.rowsHead span:nth-child(3){display:none}
+ .detailLine span{font-size:12px}.detailLine b{font-size:14px}
+ .sizes button{font-size:12px;padding:7px}.widthBox{gap:4px}#woodWidth{width:82px}
+}
+@media print{
+ .sizes,.prbutton,.balance a,summary,#jumpArt,.shortJump{display:none}
+ .buygrid{display:block}.chosen{margin-top:10px;display:block}
+ .priceRow{min-height:38px;padding:4px 10px}.rowsHead,.priceRow{grid-template-columns:minmax(0,1fr) 10% 10% 19% 18%}
+ .rowsHead span:nth-child(2),.rowsHead span:nth-child(3),.nf,.nm{display:block}
+ .miniprice,.chosen,.priceRow{break-inside:avoid}.intro p,.logic,.prstat,.prdetail,.palette li,.pick label,.spec{font-size:11px}
+ .item,.other{padding:10px}.prhead strong{font-size:15px}
+}
+
+body{font-size:16px}
+.tag{display:inline-block;font-size:14px;color:var(--teal)}
+.intro{display:block}h1{margin:6px 0 10px;font-size:clamp(24px,3.1vw,35px)}
+nav .group{gap:7px}nav .group:last-child{flex-wrap:wrap}
+#openShare,#copyText{color:#0d4d42;font-weight:bold;background:#e3f5ea;border-color:#d3efdf}
+#openShare:hover,#copyText:hover{background:#fff;color:#123c38}
+#sharesheet{width:min(94vw,520px);border:1px solid #c2d9d0;border-radius:16px;color:inherit;padding:22px;box-shadow:0 16px 80px #153d3940}
+#sharesheet::backdrop{background:#06261f75}
+#sharesheet h2{font-size:21px}#sharesheet p{font-size:14px;margin:8px 0}
+#sharesheet button{font:inherit;font-size:14px;font-weight:bold;min-height:40px;padding:7px 13px;border:1px solid #c1d6ce;background:white;color:var(--teal);border-radius:7px;cursor:pointer}
+#sharesheet #dismiss{border:none}
+#sharesheet #copyText{background:var(--teal);color:#fff}
+#sharesheet .group{gap:8px}
+#sharetext{display:block;width:100%;height:245px;min-height:160px;max-height:45vh;font:inherit;font-size:15px;line-height:1.6;padding:12px;margin:15px 0;border:1px solid #c1d6ce;border-radius:8px;background:#f6faf7;color:#1e4038;resize:vertical}
+#copied{color:var(--teal);font-weight:600}
+.prbutton,.sizes button,.scope,.prstat,.prdetail,.priceName b,.compared,.nm,.nf{font-size:14px}
+.sizes button{padding:7px 10px}
+#howWide,.tinyhelp,#selSize,#compareLabel,#itemNote,.rowsHead{font-size:14px}
+.priceName small{font-size:13px}
+#howWide{margin-top:11px}
+.eyebrow{font-size:14px}
+header button{padding:6px 10px}
+.intro p{font-size:16px}
+#woodCost{padding-top:14px}
+.intro a{white-space:nowrap}
+@media(max-width:1050px){nav{flex-wrap:wrap}nav .group{gap:6px}header button{padding:6px 8px}}
+@media(max-width:970px){nav{display:block;padding:7px 0}nav>.group{justify-content:space-between}nav>.group+.group{margin-top:4px}:root{scroll-padding-top:104px}nav b{font-size:18px}}
+@media(max-width:720px){
+ .priceName b{font-size:14px}.priceRow{min-height:59px}.priceName small{font-size:12px}
+ .rowsHead,.priceRow{grid-template-columns:minmax(0,1fr) 24% 24%;padding-left:12px;padding-right:10px}
+ .nf,.nm,.rowsHead span:nth-child(2),.rowsHead span:nth-child(3){display:none}
+ .allmoney{font-size:15px}.compared,.rowsHead{font-size:13px}
+ .withsteps{font-size:15px}.scope{font-size:13px}.sizes button{padding:7px 9px;font-size:14px}
+ .intro p{font-size:15px}#note{font-size:12px}
+ .intro p,.intro p a{line-height:1.65}
+ .prstat,.prdetail{font-size:14px}
+ .chosen{padding:13px}
+ #sharetext{font-size:16px}
+ header button{padding:6px 7px;font-size:13px}
+}
+@media(max-width:535px){nav>.group:last-child{display:grid;grid-template-columns:1fr 1.22fr .85fr .85fr;gap:5px}header button{padding:6px 2px;font-size:13px;white-space:nowrap}#note{font-size:12px}nav>.group:first-child{font-size:14px}nav b{font-size:17px}.widthBox{font-size:14px}#howWide,.tinyhelp,.scope{font-size:13px}.sizes{width:100%}.sizes button{flex:1}.priceName b{font-size:14px}.scope{line-height:1.5}.prdetail{font-size:13px}}
+@media(max-width:370px){.allmoney{font-size:14px}.compared,.rowsHead{font-size:12px}header button{font-size:12px}.sizes button{padding:6px 3px}.widthBox{font-size:13px}.group{gap:5px}#sharesheet{padding:14px}.priceName b{font-size:13px}.rowsHead,.priceRow{padding-right:7px;grid-template-columns:minmax(0,1fr) 26% 26%}#sharesheet button{padding:6px 9px}#note{font-size:12px}nav>.group:first-child{font-size:13px}}
+@media print{header{display:none}#sharesheet{display:none}.intro{display:block}main{width:100%}.priceName b,.compared,.allmoney{font-size:13px}.rowsHead,.priceRow{grid-template-columns:minmax(0,1fr) 10% 10% 19% 18%}.nf,.nm,.rowsHead span:nth-child(2),.rowsHead span:nth-child(3){display:block}#restaSamples,#more{break-before:page}}
+
+
+
+.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:13px 0 14px}
+.choices button{cursor:pointer;text-align:left;border:1px solid #bcd2ca;background:white;padding:11px 15px;border-radius:9px;font:inherit;color:#335249;line-height:1.55;font-size:15px}
+.choices button span,.replybox,.colour,.extra,.voteLinks{display:flex;align-items:center;gap:9px}
+.choices button span{justify-content:space-between;color:#0e5148;font-size:17px;margin-bottom:4px}
+.choices button strong{font-size:20px;line-height:1.5}
+.choices button[aria-pressed=true]{background:#e1f0e8;border-color:#116754;box-shadow:inset 0 0 0 1px #116754}
+.choices button[aria-pressed=true] b::before{content:"✓ ";color:#0d6558}
+.choices button:hover{border-color:var(--teal)}
+.replybox,.voteLinks{font-size:15px;gap:9px 18px;flex-wrap:wrap}
+.extra{cursor:pointer}.extra:has(:disabled){color:#677674;cursor:default}
+#fav{width:218px;max-width:56vw;cursor:text;height:38px;border-radius:6px;border:1px solid #93aea3;padding:6px 9px;font:inherit;font-size:16px}
+.replycopy{font:inherit;cursor:pointer;background:#146756;color:white;border-radius:6px;border:0;padding:7px 14px}
+.replycopy:disabled{background:#6f7b76}
+#answer{font-size:14px;color:#1c5b4e;margin:9px 0;line-break:strict;overflow-wrap:anywhere}.voteLinks a{font-size:14px}
+@media(max-width:880px){.choices{grid-template-columns:1fr;gap:7px}.choices button{padding:8px 12px;font-size:14px}.choices button span{font-size:16px;margin:0}.choices button strong{font-size:18px}.extra,.colour,.replycopy{font-size:14px}.replybox{gap:9px 14px}.voteLinks{gap:7px 15px}.voting{margin-bottom:10px}}
+@media(max-width:600px){.extra{order:1}.replycopy{order:2}.colour{order:3;width:100%}#fav{flex:1;max-width:100%;min-width:120px}.replybox{justify-content:space-between}}
+@media print{.voting{display:none}}
+
+
+</style>
+</head><body>
+<header><nav><div class="group"><div>見本代の合計　<b id="total" aria-live="polite">990円</b></div><span id="note">選択は比較用です</span></div><div class="group"><button id="standard">RESTA 3種</button><button id="free">リーベ 無料5点</button><button id="clear">見本解除</button><button type="button" id="openShare" aria-haspopup="dialog">共有</button></div></nav></header>
+<main>
+<div class="intro">
+ <div class="tag">人工木デッキ　／　2026年12月25日 価格確認</div>
+ <h1>どの見本を取り寄せる？</h1>
+ <p>見たいセットを選んで、気になる色も教えてね。選ぶだけで注文されることはありません。</p><div class="voting">
+ <div class="choices" role="group" aria-label="取り寄せたい見本の組み合わせ">
+  <button type="button" data-package="A"><span><b>A　リーベ</b><strong>0円</strong></span>床板4色と幕板4色。床と側面の色を合わせて見たいときに。</button>
+  <button type="button" data-package="B"><span><b>B　RESTA 2種類</b><strong>660円</strong></span>定番のスタンダードと汚れに強いプロテクトの計6色。</button>
+  <button type="button" data-package="C"><span><b>C　RESTA 3種類</b><strong>990円</strong></span>Bに価格を抑えたベーシック4色を追加。計10色。</button>
+ </div>
+ <div class="replybox">
+  <label class="extra"><input id="freeplus" type="checkbox">無料のAも追加</label>
+  <label class="colour" for="fav">気になる色<input type="text" maxlength="80" placeholder="例　キャメルとグレー" autocomplete="off" id="fav"></label>
+  <button type="button" class="replycopy" id="replyBtn">返事をコピー</button>
+ </div>
+ <div id="answer" role="status"></div>
+ <div class="voteLinks"><a href="https://www.diy-shop.jp/second/artificial-wood-deck/color-design.html" target="_blank" rel="noopener noreferrer">RESTAの公式色見本と施工例</a><a href="#restaSamples">全候補の見本と申込先</a><a href="#woodCost">板材費を比較</a></div>
+</div>
+
+</div>
+<noscript><style>header,#woodCost,.pick input,.intro p,.voting{display:none}.lowjs{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px}.lowjs td,.lowjs th{border-bottom:1px solid #bdcec8;padding:9px 3px;text-align:right}.lowjs :first-child{text-align:left}</style><section>
+<h2>幅2,400 × 奥行1,615 mm</h2><p>税込の板材費です。送料・下地・金具・束・基礎・工賃を含みません。</p>
+<table class="lowjs"><tr><th>候補</th><th>本体のみ</th><th>左右各2段込み</th></tr><tr><td>RESTA<br><b>スタンダード</b></td><td>35,640円</td><td>50,160円</td></tr><tr><td>RESTA<br><b>プロテクト</b></td><td>48,840円</td><td>66,660円</td></tr><tr><td>RESTA<br><b>ベーシック</b></td><td>22,176円</td><td>31,020円</td></tr><tr><td>DIYリーベ<br><b>アドバンスデッキ3</b></td><td>30,230円</td><td>41,870円</td></tr><tr><td>アートウッド<br><b>Eee-Deck 中空</b></td><td>100,640円</td><td>131,560円</td></tr><tr><td>エコウッド<br><b>人工木デッキ</b></td><td>39,200円</td><td>54,640円</td></tr></table>
+<p>幅の変更や見本代の計算には、JavaScriptが使えるブラウザで開いてください。</p></section></noscript>
+<section id="woodCost" aria-labelledby="costHeading">
+ <div class="priceTitle">
+  <div><span class="eyebrow">幕板は正面と左右の3面</span><h2 id="costHeading">床板と幕板の概算</h2></div>
+  <div class="scope">税込・送料別　／　下地・金具・束・基礎・工賃を除く</div>
+ </div>
+ <div class="dims">
+  <div class="widthBox"><label for="woodWidth">本体幅</label><input id="woodWidth" type="number" step="1" min="300" max="20000" value="2400" inputmode="numeric" aria-describedby="howWide"><span>mm</span><i>×</i><span>奥行 <b>1,615</b> mm</span></div>
+  <div class="sizes" aria-label="本体幅の候補">
+   <button data-width="2400" type="button" aria-pressed="true">2,400 mm</button><button data-width="1834" type="button" aria-pressed="false">1,834 mm</button><button data-width="2438" type="button" aria-pressed="false">2,438 mm</button>
+  </div>
+  <label class="withsteps"><input type="checkbox" id="withSteps" checked> 左右に各2段の板材を加える</label>
+ </div>
+ <p id="howWide">本体幅は壁に沿った長さです。階段を含めずに入力してください。奥行は1,615 mmで固定し、幕板は正面と左右に付けます。</p>
+ <p id="invalidWidth" hidden role="alert">本体幅を300～20,000 mmの整数で入力してください。下の金額は直前の有効な幅での試算です。</p>
+ <div class="buygrid">
+  <div class="choicetable">
+   <div class="rowsHead"><span>候補を選択</span><span>床板</span><span>幕板</span><span>板材合計</span><span>基準との差</span></div>
+   <div id="boardRows" role="group" aria-label="製品を選んで費用の内訳を表示"></div>
+   <p class="tinyhelp">差額は同じ条件のスタンダードと比べた金額です。 <a class="shortJump" href="#chosenBoard">選んだ板の内訳を見る</a></p>
+  </div>
+  <aside id="chosenBoard" class="chosen" aria-live="polite" aria-atomic="true">
+   <div class="balance"><b id="selName"></b><a id="seeSamples" href="#item-std">見本へ</a></div>
+   <div id="selSize"></div>
+   <div id="selCost"></div>
+   <div id="compareLabel"></div>
+   <div id="math"></div>
+   <p id="itemNote"></p>
+   <button type="button" hidden id="jumpArt">幕板の高さを変更する</button>
+  </aside>
+ </div>
+ <details class="logic">
+  <summary>購入本数の計算方法とアートウッドの幕板設定</summary>
+  <div class="logicBody">
+   <p><b>床板</b>　窓から庭へ向けて張り、奥行1,615 mmに対して各列に定尺材を1本ずつ使います。本体幅から両端分28 mmを引き、板の間に6 mmのすき間を見込んで列数を切り上げます。床板の幅は各商品の公称値です。</p>
+   <p><b>幕板</b>　正面は本体幅を定尺長で割って本数を切り上げ、左右は各1本です。家側は含みません。商品ごとに高さや厚みが違います。</p>
+   <p><b>階段分</b>　左右各2段で計4段。1段につき床板1本から864 mmを2枚、幕板1本から正面874 mmと側面314 mmを2枚取る仮定です。追加は床板4本と幕板4本。段鼻金具や骨組みは別です。</p>
+   <p><b>余りと調整</b>　正面や側面の端材は他の部位に使わず、予備材は含めません。端の細い板や目地の調整、幕板の厚み、支持条件の違いで数量は変わります。商品ごとの仕様に合わせて調整する前の、価格比較用の本数です。</p>
+  </div>
+  <label class="doubleline"><input type="checkbox" id="doubleArt"> アートウッドのみ、本体の幕板を上下2枚で見積もる</label>
+  <p class="tinyhelp">Eee-Board は高さ98 mmです。初期値は1枚分、上下2枚で公称196 mm相当です。2枚にしても階段分の枚数は変えません。</p>
+ </details>
+</section>
+<section id="restaSamples">
+<div class="line"><h2>RESTA ｜ RESIN WOOD2</h2><div class="group"><a class="" href="https://www.diy-shop.jp/second/artificial-wood-deck/color-design.html" target="_blank" rel="noopener noreferrer">公式の色と施工例</a>　<a class="" href="https://www.diy-shop.jp/second/exterior/resin-wood/" target="_blank" rel="noopener noreferrer">3タイプの仕様と価格</a></div></div>
+<p>サンプルは各シリーズ1セットまで、各330円で、メール便の送料は一部地域を除き無料です。3種類で10色を990円で比較できます。床板は3種類とも幅145 × 厚さ25 mm。下の「床板」「幕板」は実寸の製品で、価格は税込・送料別です。</p>
+<div class="resta"><div class="item"><div class="top"><span>価格比較の基準</span><b>3色</b></div>
+<h3>スタンダード</h3><p class="reason">リブの細かな凹凸と、グレーと暖色の違いを確認。</p><ul class="palette">
+<li><em>51</em>ブラウン</li><li><em>52</em>グレー</li><li><em>53</em>キャメル</li></ul>
+<div class="spec"><a class="" href="https://www.diy-shop.jp/item.php?cc=0000108503" target="_blank" rel="noopener noreferrer">床板</a> 1,795 mm　1,760円／本<br><a class="" href="https://www.diy-shop.jp/item.php?cc=0000108504" target="_blank" rel="noopener noreferrer">幕板</a> 150×13 mm　1,870円／本</div>
+<div class="pick"><label><input type="checkbox" value="330" data-code="rss" data-name="RESTA スタンダード" checked><span>330円</span></label><a class="action" href="https://www.diy-shop.jp/item.php?cc=0000109562" target="_blank" rel="noopener noreferrer">申込ページ</a></div>
+</div><div class="item"><div class="top"><span>汚れにくさを重視</span><b>3色</b></div>
+<h3>プロテクト</h3><p class="reason">二層構造で汚れに強いタイプ。明るさの違うブラウンを横に並べて比較。</p><ul class="palette">
+<li><em>61</em>ナチュラルブラウン</li><li><em>62</em>ミディアムブラウン</li><li><em>63</em>ダークブラウン</li></ul>
+<div class="spec"><a class="" href="https://www.diy-shop.jp/item.php?cc=0000108506" target="_blank" rel="noopener noreferrer">床板</a> 1,795 mm　2,585円／本<br><a class="" href="https://www.diy-shop.jp/item.php?cc=0000108507" target="_blank" rel="noopener noreferrer">幕板</a> 150×13 mm　1,870円／本</div>
+<div class="pick"><label><input type="checkbox" value="330" data-code="rsp" data-name="RESTA プロテクト" checked><span>330円</span></label><a class="action" href="https://www.diy-shop.jp/item.php?cc=0000110571" target="_blank" rel="noopener noreferrer">申込ページ</a></div>
+</div><div class="item"><div class="top"><span>木目と価格を重視</span><b>4色</b></div>
+<h3>ベーシック</h3><p class="reason">木目の凹凸がある価格を抑えたタイプ。幕板の厚みが違うので取付部を再検討。</p><ul class="palette">
+<li><em>11</em>ウッディブラウン</li><li><em>12</em>ウッディチャコールグレー</li><li><em>13</em>ウッディナチュラル</li><li><em>15</em>ウッディサンドベージュ</li></ul>
+<div class="spec"><a class="" href="https://www.diy-shop.jp/item.php?cc=0000118731" target="_blank" rel="noopener noreferrer">床板</a> 1,795 mm　1,111円／本<br><a class="" href="https://www.diy-shop.jp/item.php?cc=0000118732" target="_blank" rel="noopener noreferrer">幕板</a> 145×9.5 mm　1,100円／本</div>
+<div class="pick"><label><input type="checkbox" value="330" data-code="rsb" data-name="RESTA ベーシック" checked><span>330円</span></label><a class="action" href="https://www.diy-shop.jp/item.php?cc=0000119147" target="_blank" rel="noopener noreferrer">申込ページ</a></div>
+</div></div>
+<p class="hint">RESTAのカットサンプルは床板用です。幕板単品のページはサンプル対象外と表示されています。ベーシックの幕板は厚さ9.5 mmで、ほかの2種類とは異なります。　<a class="" href="https://www.diy-shop.jp/second/exterior/resin-wood/difference.html" target="_blank" rel="noopener noreferrer">スタンダードとプロテクトの違い</a></p>
+</section>
+<section id="more">
+<div class="line"><h2>他社の床材や幕板も比べる</h2></div>
+<p>下記の板材費は、各社の代表的な品番で試算しました。選んだ色の価格は内訳の販売ページでご確認ください。幅や溝の形状はメーカーごとに異なります。他社品を採用する場合は、床板の枚数や下地・留め具との適合を確認します。</p>
+<div class="others">
+<div class="other"><div class="top"><span>DIYリーベ</span><b>送料込み 0円から</b></div>
+<h3>アドバンスデッキ3</h3>
+<p>色別の床材は厚さ25 × 幅140 × 長さ100 mm。手に取って見やすい長さです。幕板の4色セットも無料です。</p>
+<div class="links"><div class="pick"><label><input type="checkbox" value="0" data-code="lilg" data-name="リーベ ライトブラウン" ><span>ライトブラウン　0円</span></label><a class="action" href="https://www.1128.jp/shopdetail/000000016430/" target="_blank" rel="noopener noreferrer">申込ページ</a></div><div class="pick"><label><input type="checkbox" value="0" data-code="lidk" data-name="リーベ ダークブラウン" ><span>ダークブラウン　0円</span></label><a class="action" href="https://www.1128.jp/shopdetail/000000016431/" target="_blank" rel="noopener noreferrer">申込ページ</a></div><div class="pick"><label><input type="checkbox" value="0" data-code="ligr" data-name="リーベ グレー" ><span>グレー　0円</span></label><a class="action" href="https://www.1128.jp/shopdetail/000000016432/" target="_blank" rel="noopener noreferrer">申込ページ</a></div><div class="pick"><label><input type="checkbox" value="0" data-code="litk" data-name="リーベ チーク" ><span>チーク　0円</span></label><a class="action" href="https://www.1128.jp/shopdetail/000000016433/" target="_blank" rel="noopener noreferrer">申込ページ</a></div>
+<div class="pick"><label><input type="checkbox" value="0" data-code="liMs" data-name="リーベ 幕板4色" ><span>幕板4色　0円</span></label><a class="action" href="https://www.1128.jp/shopdetail/000000016578/" target="_blank" rel="noopener noreferrer">申込ページ</a></div>
+<div class="pick"><label><input type="checkbox" value="400" data-code="liFs" data-name="リーベ 床材4色セット" ><span>床材4色　400円</span></label><a class="action" href="https://www.1128.jp/shopdetail/000000016434/" target="_blank" rel="noopener noreferrer">申込ページ</a></div></div>
+<p class="sub">4色セットの床材は長さ40 mm。個人は有料です。単色品と重複するので、どちらかを選んでください。<a class="" href="https://www.1128.jp/blog/samples" target="_blank" rel="noopener noreferrer">数量の案内</a>では通常、各種類1点、全体で最大10点です。</p>
+</div>
+<div class="other"><div class="top"><span>アートウッド</span><b>5枚まで無料</b></div><h3>Eee-Deck と Eee-Board</h3>
+<p>個人の施主も申請できます。床と幕板を同じ色で見たいときは、申込フォームで次の5点を選ぶのがおすすめです。</p>
+<div class="artbox"><b>中空の床材　Eee-Deck</b><ul><li>ライトブラウン</li><li>ナチュラル</li><li>モダンブラック</li></ul>
+<b>幕板材　Eee-Board（無垢）</b><ul><li>ライトブラウン</li><li>ナチュラル</li></ul></div>
+<div class="pick"><label><input type="checkbox" value="0" data-code="art" data-name="アートウッド 5枚" ><span>計5枚　0円</span></label><a class="action" href="https://www.art-wood.jp/sample2/" target="_blank" rel="noopener noreferrer">申込ページ</a></div>
+<p class="sub">送料の明記は確認できません。個人は会社名などの記入例に沿って入力。<a class="" href="https://www.art-wood.jp/product/ewh-dc135/" target="_blank" rel="noopener noreferrer">中空床材の仕様</a>も参照できます。</p>
+</div>
+<div class="other"><div class="top"><span>エコウッド</span><b>3色　1人1セット</b></div><h3>人工木の床板</h3>
+<p>販売店の<a class="" href="https://store.shopping.yahoo.co.jp/ecowood-shop/bcccb9a2f9d.html" target="_blank" rel="noopener noreferrer">床板の色展開</a>はブラウン、ベージュ、ダークブラウン。見本は同じ商品番号 JAN9927 のものです。</p>
+<div class="artbox"><b>価格と送料が分かる注文先</b><p>Yahoo!ショッピングの直営店は100円で全国送料無料表示です。</p></div>
+<div class="pick"><label><input type="checkbox" value="100" data-code="eco" data-name="エコウッド 3色" ><span>床板3色　100円</span></label><a class="action" href="https://store.shopping.yahoo.co.jp/ecowood-shop/deck-sample.html" target="_blank" rel="noopener noreferrer">申込ページ</a></div>
+<p class="sub"><a class="" href="https://www.lattice-shop.jp/SHOP/deck-sample.html" target="_blank" rel="noopener noreferrer">エコウッド別サイトの同じ見本</a>は商品代0円の掲載があります。送料の表示を確認して選んでください。両方に申し込む必要はありません。</p>
+</div></div>
+</section>
+<footer><h2>見本の比べ方</h2>
+<p>床板は水平に、幕板は縦にして、日中と夕方の両方で色や質感を比べます。屋外からも室内からも確認すると、外壁やサッシとの組み合わせをイメージしやすくなります。色名が同じでも、床板と幕板で見え方が異なる場合があります。</p></footer>
+<div class="footer">税込表示。アートウッドの送料は合計対象外です。在庫や配送条件は各店の申込ページでご確認ください。サンプルの申込みは各店で行ってください。このページでの計算や見本の選択で、申込みや注文が確定することはありません。</div>
+</main>
+<dialog id="sharesheet" aria-labelledby="shareTitle">
+ <div class="balance"><h2 id="shareTitle">選んだ条件を共有</h2><button type="button" id="dismiss">閉じる</button></div>
+ <p id="sharehint"></p>
+ <textarea readonly id="sharetext" aria-label="共有する内容" spellcheck="false"></textarea>
+ <div class="group"><button id="copyText" type="button">金額とリンクをコピー</button><button id="quicklink" type="button" hidden>リンクだけコピー</button></div>
+ <p role="status" id="copied"></p>
+</dialog>
+<script>
+const list=[...document.querySelectorAll('.pick input')],get=id=>document.getElementById(id),singles=['lilg','lidk','litk','ligr'];
+function show(){let chosen=list.filter(b=>b.checked);get('total').textContent=chosen.reduce((s,b)=>s+Number(b.value),0).toLocaleString('ja-JP')+'円';get('note').textContent=chosen.length+'点を選択'+(chosen.some(b=>b.dataset.code==='art')?' ／ アートウッド送料は未確認':' ／ 選択は比較用です')}
+function set(ids){for(const b of list)b.checked=ids.includes(b.dataset.code);show()}
+list.forEach(b=>b.onchange=()=>{const code=b.dataset.code;if(b.checked){if(code==='liFs')for(const el of list.filter(x=>singles.includes(x.dataset.code)))el.checked=false;if(singles.includes(code))list.find(x=>x.dataset.code==='liFs').checked=false}show()});
+get('clear').onclick=()=>set([]);get('free').onclick=()=>set([...singles,'liMs']);get('standard').onclick=()=>set(['rss','rsp','rsb']);show()
+</script>
+<script>
+(()=>{
+const products=[{"id":"std","name":"スタンダード","maker":"RESTA","width":145,"thick":25,"len":1795,"unit":1760,"height":150,"faceT":13,"faceL":1795,"facePrice":1870,"url":"https://www.diy-shop.jp/item.php?cc=0000108503","faceUrl":"https://www.diy-shop.jp/item.php?cc=0000108504","note":"他の5種類と費用を比べる基準です。幕板はプロテクトと同じ価格です。"},{"id":"pro","name":"プロテクト","maker":"RESTA","width":145,"thick":25,"len":1795,"unit":2585,"height":150,"faceT":13,"faceL":1795,"facePrice":1870,"url":"https://www.diy-shop.jp/item.php?cc=0000108506","faceUrl":"https://www.diy-shop.jp/item.php?cc=0000108507","note":"スタンダードと比べて、床板1本につき825円高く、幕板は同額です。"},{"id":"basic","name":"ベーシック","maker":"RESTA","width":145,"thick":25,"len":1795,"unit":1111,"height":145,"faceT":9.5,"faceL":1795,"facePrice":1100,"url":"https://www.diy-shop.jp/item.php?cc=0000118731","faceUrl":"https://www.diy-shop.jp/item.php?cc=0000118732","note":"幕板は厚さ9.5 mmです。厚さ13 mmの幕板とは固定方法が異なる場合があります。"},{"id":"adv","name":"アドバンスデッキ3","maker":"DIYリーベ","width":140,"thick":25,"len":2000,"unit":1430,"height":145,"faceT":10,"faceL":2000,"facePrice":1480,"url":"https://www.1128.jp/shopdetail/000000016383/","faceUrl":"https://www.1128.jp/shopdetail/000000016406/","note":"ライトブラウンの中空床材と幅広の共通幕板で試算。別途、重量に応じた送料がかかります。"},{"id":"art","name":"Eee-Deck 中空","maker":"アートウッド","width":133,"thick":26,"len":2000,"unit":4980,"height":98,"faceT":11,"faceL":2000,"facePrice":2750,"url":"https://www.art-wood.jp/product/ewh-dc135/","faceUrl":"https://www.art-wood.jp/product/ewh-b100/","note":"床板はDC135、幕板はB100で試算。幕板の高さは98 mmで、他社の145～150 mmより低くなります。"},{"id":"eco","name":"人工木デッキ","maker":"エコウッド","width":145,"thick":25,"len":1800,"unit":1980,"height":145,"faceT":31,"faceL":1790,"facePrice":1880,"url":"https://store.shopping.yahoo.co.jp/ecowood-shop/deck145-br.html","faceUrl":"https://store.shopping.yahoo.co.jp/ecowood-shop/deck-makuita-br.html","note":"ブラウンの床板と厚さ31 mmの幕板で試算。端部の納まりや固定方法は再検討が必要です。"}];
+const el=id=>document.getElementById(id),number=n=>n.toLocaleString('ja-JP'),yen=n=>number(n)+'円';
+const base=products[0],width=el('woodWidth'),steps=el('withSteps'),art=el('doubleArt'),table=el('boardRows');
+const go=(link,text)=>'<a target="_blank" rel="noopener noreferrer" href="'+link+'">'+text+'</a>';
+const inputs=Array.from(document.querySelectorAll('.sizes button'));
+let active='std',mm=2400;
+const calculate=p=>{
+ const extra=steps.checked?4:0;
+ const nf=Math.ceil((mm-28+6)/(p.width+6))+extra;
+ const nm=(Math.ceil(mm/p.faceL)+2)*(p.id==='art'&&art.checked?2:1)+extra;
+ const floor=nf*p.unit,face=nm*p.facePrice;
+ return {nf,nm,floor,face,total:floor+face}
+};
+function variant(id){return products.find(q=>q.id===id)}
+function pick(id,move){
+ active=id;render();
+ if(move){
+  const section=el('woodCost'),pad=document.querySelector('header').offsetHeight+8;
+  const pos=window.innerWidth<=970?document.querySelector('.chosen'):section;
+  window.scrollTo({top:Math.max(0,window.scrollY+pos.getBoundingClientRect().top-pad),behavior:'instant'});
+ }
+}
+const catalog=[...document.querySelectorAll('.resta .item, .others .other')];
+let cardData={};
+for(let [i,p] of products.entries()){
+ let item=catalog[i];item.id='item-'+p.id;
+ let row=document.createElement('button');
+ row.type='button';row.className='priceRow';row.id='row-'+p.id;row.setAttribute('aria-controls','chosenBoard');
+ row.innerHTML='<span class="priceName"><span class="ring"></span><span><b>'+p.name+'</b><small>'+p.maker+'</small></span></span><span class="nf"></span><span class="nm"></span><span class="allmoney"></span><span class="compared"></span>';
+ row.onclick=()=>pick(p.id,false);table.appendChild(row);
+ let mini=document.createElement('div');mini.className='miniprice';mini.id='pr-'+p.id;
+ mini.innerHTML='<div class="prhead"><span>板材費の概算</span><strong></strong></div><div class="prstat"></div><div class="prdetail"></div><button class="prbutton" type="button">この板で試算を見る</button>';
+ mini.querySelector('button').onclick=()=>pick(p.id,true);mini.querySelector('button').setAttribute('aria-label',p.maker+' '+p.name+'の試算を見る');
+ const slot=item.querySelector('h3');slot.after(mini);
+ cardData[p.id]={row,mini,item};
+}
+function render(){
+ let current=variant(active),c=calculate(current),ref=calculate(base).total;
+ let fMeta='本体幅 '+number(mm)+' mm'+(steps.checked?' ＋ 左右各2段':' ・ 本体のみ');
+ let delta=v=>v>0?'＋'+yen(v):v===0?'同額':'−'+yen(-v);
+ for(let p of products){
+  let {nf,nm,floor,face,total}=calculate(p), {row,mini,item}=cardData[p.id];
+  row.querySelector('.nf').textContent=nf+'本';row.querySelector('.nm').textContent=nm+'本';
+  row.querySelector('.allmoney').textContent=yen(total);
+  row.setAttribute('aria-label',p.maker+' '+p.name+' 床板'+nf+'本、幕板'+nm+'本、合計'+yen(total)+(p===base?'、比較の基準':'、スタンダード比'+delta(total-ref)));
+  row.querySelector('.compared').textContent=p===base?'基準':delta(total-ref);
+  row.setAttribute('aria-pressed',String(p.id===active));row.querySelector('.compared').className='compared '+(total<ref?'saving':total>ref?'premium':'');
+  mini.querySelector('strong').textContent=yen(total);mini.querySelector('.prstat').textContent=fMeta;
+  mini.querySelector('.prdetail').textContent='床板'+nf+'本 '+yen(floor)+' ＋ 幕板'+nm+'本 '+yen(face);
+  item.classList.toggle('selectedBoard',active===p.id);
+ }
+ el('selName').textContent=current.maker+' ｜ '+current.name;
+ el('selSize').textContent=fMeta;el('selCost').textContent=yen(c.total);
+ el('compareLabel').textContent=current===base?'価格比較の基準':'スタンダード比　'+delta(c.total-ref);
+ function line(title,n,unit,sum,link,dim){
+  return '<div class="detailLine"><div>'+go(link,title)+'<span>'+n+'本 × '+yen(unit)+'</span><b>'+yen(sum)+'</b></div><small>'+dim+' mm</small></div>'
+ }
+ el('math').innerHTML=line('床板',c.nf,current.unit,c.floor,current.url,'幅'+current.width+' × 厚'+current.thick+' × 長'+number(current.len))+line('幕板',c.nm,current.facePrice,c.face,current.faceUrl,'高'+current.height+' × 厚'+current.faceT+' × 長'+number(current.faceL))+'<div class="stepinside">'+(steps.checked?'うち階段分　'+yen(4*(current.unit+current.facePrice)):'左右各2段も含めると　'+yen(c.total+4*(current.unit+current.facePrice)))+'</div>';
+ el('itemNote').textContent=current.note+(active==='art'?(art.checked?' 本体は上下2枚です。':' 本体は1枚の設定です。'):'');
+ el('seeSamples').href='#item-'+active;el('jumpArt').hidden=active!=='art';
+ inputs.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.width)===mm)));
+}
+function updateWidth(){
+ let n=width.valueAsNumber,valid=Number.isInteger(n)&&n>=300&&n<=20000;
+ width.setAttribute('aria-invalid',String(!valid));el('invalidWidth').hidden=valid;
+ if(valid){mm=n;render()}
+}
+inputs.forEach(b=>b.onclick=()=>{width.value=b.dataset.width;updateWidth()});
+width.oninput=updateWidth;width.onchange=updateWidth;
+steps.onchange=render;art.onchange=render;
+el('jumpArt').onclick=()=>{document.querySelector('.logic').open=true;art.focus({preventScroll:true});art.scrollIntoView({block:'center'})};
+window.addEventListener('pageshow',updateWidth);
+updateWidth();
+})();
+</script>
+<script>
+
+// ページを開いた人の端末内でのみ計算する
+(()=>{
+ const $=id=>document.getElementById(id);
+ const live=/^https?:$/.test(location.protocol);
+ const width=$('woodWidth'),steps=$('withSteps'),double=$('doubleArt');
+ const opt=()=>[...document.querySelectorAll('input[data-code]:checked')].map(el=>el.dataset.code);
+ const active=()=>document.querySelector('button.priceRow[aria-pressed=true]').id.slice(4);
+ function restore(){
+   if(!location.hash.startsWith('#plan='))return;
+   const q=new URLSearchParams(location.hash.slice(1)),id=q.get('plan'),w=Number(q.get('w'));
+   if(!['std','pro','basic','adv','art','eco'].includes(id)||!Number.isInteger(w)||w<300||w>20000)return;
+   width.value=w;width.dispatchEvent(new Event('input'));
+   steps.checked=q.get('stairs')==='1';double.checked=q.get('tall')==='1';
+   if(q.has('samples')){
+     const values=q.get('samples').split(',');
+     set(values.includes('liFs')?values.filter(x=>!singles.includes(x)):values);
+   }
+   $('row-'+id).click();
+ }
+ function plan(){
+   let url=new URL(location.href);url.search='';url.hash=new URLSearchParams({plan:active(),w:width.value,stairs:+steps.checked,tall:+double.checked,samples:opt().join(',')});
+   return url.href
+ }
+ function cc(){
+   const chose=opt(),state=steps.checked?'左右各2段込み':'本体のみ',val=Number(width.value).toLocaleString('ja-JP');
+   const c=[...document.querySelectorAll('#math .detailLine')].map(e=>[e.querySelector('a').textContent.trim(),e.querySelector('span').textContent,e.querySelector('b').textContent].join(' '));
+   const t=['人工木デッキの板材費（税込）',$('selName').textContent,'幅'+val+' × 奥行1,615 mm　'+state,...c,'合計 '+$('selCost').textContent,'送料・下地・金具・束・基礎・工賃は別途。'];
+   if(active()==='art')t.push('本体の幕板は'+(double.checked?'上下2枚':'1枚')+'。');
+   if(chose.length)t.push('見本代は別途 '+$('total').textContent+'（'+chose.length+'点）'+(chose.includes('art')?'。アートウッドの見本送料は未確認。':''));
+   if(live)t.push(plan());
+   else t.push(...[...document.querySelectorAll('#math a')].map(x=>x.textContent.trim()+' '+x.href));
+   return t.join('\n')
+ }
+ const dd=$('sharesheet'),ta=$('sharetext'),status=$('copied');
+ function close(){if(dd.open)dd.close();else dd.removeAttribute('open')}
+ function open(){
+   if(!width.value||!width.validity.valid){width.focus();width.reportValidity();return}
+   status.textContent='';ta.value=cc();$('quicklink').hidden=!live;
+   $('sharehint').textContent=live?'リンクを開くと、選んだ板・幅・階段と見本の選択を再現します。':'メッセージに貼り付けられる金額と商品リンクです。相手も条件を変える場合は、このHTMLファイルを添付してください。';
+   if(dd.showModal)dd.showModal();else dd.setAttribute('open','');
+ }
+ async function copy(link){
+   const v=link?plan():cc();ta.value=v;status.textContent='';
+   let ok=false;
+   try{await navigator.clipboard.writeText(v);ok=true}catch(e){ta.focus();ta.select();try{ok=document.execCommand('copy')}catch(e){}}
+   status.textContent=ok?(link?'比較用のリンクをコピーしました。':'金額とリンクをコピーしました。'):'選択したテキストをコピーしてください。';
+ }
+ $('openShare').onclick=open;$('dismiss').onclick=close;$('copyText').onclick=()=>copy(false);$('quicklink').onclick=()=>copy(true);
+ dd.addEventListener('click',e=>{if(e.target===dd){const r=dd.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close()}});
+ window.addEventListener('hashchange',restore);restore();
+})();
+
+</script><script>
+(()=>{
+ const el=id=>document.getElementById(id),groups={A:['lilg','lidk','ligr','litk','liMs'],B:['rss','rsp'],C:['rss','rsp','rsb']},plus=el('freeplus'),buttons=[...document.querySelectorAll('[data-package]')],fav=el('fav'),answer=el('answer');
+ const labels={rss:'スタンダード',rsp:'プロテクト',rsb:'ベーシック',lilg:'リーベ ライトブラウン',lidk:'リーベ ダークブラウン',ligr:'リーベ グレー',litk:'リーベ チーク',liMs:'リーベ 幕板4色',liFs:'リーベ 床材4色セット',art:'アートウッド',eco:'エコウッド'};
+ const names={A:'リーベの床板4色と幕板4色',B:'RESTAのスタンダードとプロテクト',C:'RESTAのスタンダード・プロテクト・ベーシック'};
+ let chosen='',reply='';
+ function sync(){
+  const codes=list.filter(i=>i.checked).map(i=>i.dataset.code),match=arr=>arr.length===codes.length&&arr.every(x=>codes.includes(x));
+  chosen='';plus.checked=false;
+  for(const id of ['C','B','A']){
+   if(match(groups[id])){chosen=id;break}
+   if(id!=='A'&&match(groups[id].concat(groups.A))){chosen=id;plus.checked=true;break}
+  }
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.package===chosen)));
+  plus.disabled=!['B','C'].includes(chosen);
+  let pick=chosen?chosen+(plus.checked?'＋A':'')+'（'+names[chosen]+(plus.checked?'とリーベの無料見本':'')+'）':codes.map(c=>labels[c]).join('、');
+  let color=fav.value.trim();
+  reply=(pick?'見本は'+pick+'が希望です。見本代は'+el('total').textContent+'。'+(codes.includes('art')?'アートウッドの見本送料は要確認。':''):'')+(color?'気になる色は'+color+'です。':'');
+  answer.textContent=reply||'気になる見本を選んでください。';
+  el('replyBtn').disabled=!reply;
+ }
+ function choose(id,add){set(groups[id].concat(add&&id!=='A'?groups.A:[]));sync()}
+ buttons.forEach(b=>b.onclick=()=>choose(b.dataset.package,plus.checked));
+ plus.onchange=()=>choose(chosen,plus.checked);
+ for(const n of ['standard','free','clear'])el(n).addEventListener('click',sync);
+ list.forEach(b=>b.addEventListener('change',sync));fav.addEventListener('input',sync);
+ el('replyBtn').onclick=async()=>{
+  const text=reply;let ok=false;try{await navigator.clipboard.writeText(text);ok=true}catch{
+   const area=document.createElement('textarea');area.style.position='fixed';area.style.left='-9999px';area.value=text;document.body.appendChild(area);area.select();
+   try{ok=document.execCommand('copy')}catch{}area.remove()
+  }
+  answer.textContent=ok?'コピーしました。LINEなどに貼り付けられます。 '+text:'次の文を選択してコピーしてください。 '+text;
+ };
+ window.addEventListener('hashchange',sync);window.addEventListener('pageshow',sync);sync()
+})();
+
+</script></body></html>
